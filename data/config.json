@@ -1,0 +1,805 @@
+{
+  "meta": {
+    "model": "Archer BE550",
+    "hardware": "Archer BE550 v1.0",
+    "firmware": "1.1.2 Build 20251015 rel.73421",
+    "latestFirmware": "1.1.2 Build 20251015 rel.73421",
+    "mac": "B0:4E:26:A1:5C:80",
+    "wanMac": "B0:4E:26:A1:5C:81",
+    "serial": "223B7E550001234",
+    "bootTime": "2026-12-11T13:03:02.036Z",
+    "quickSetupDone": true,
+    "language": "pt"
+  },
+  "auth": {
+    "recoveryEnabled": false,
+    "smtp": {
+      "from": "",
+      "to": "",
+      "server": "",
+      "port": 587,
+      "auth": false,
+      "user": "",
+      "password": ""
+    },
+    "questions": [],
+    "localHttps": false,
+    "localScope": "all",
+    "localDevices": [],
+    "remoteEnabled": false,
+    "remoteHttps": 443,
+    "remoteHttp": 80,
+    "remoteScope": "all",
+    "remoteIp": "",
+    "thirdParty": false,
+    "uxProgram": true,
+    "passwordHash": "aeac7cf0afc8ca8b2dccdbf1a5a4360e79f4cc4ad4bd0bdccbd850500c9be8d1",
+    "passwordSalt": "40a2ba22c4aea341a829e045208ca86b",
+    "answerSalt": "8d2a43207102c20d773ed99f179e2dac"
+  },
+  "cloud": {
+    "loggedIn": false,
+    "email": "",
+    "users": []
+  },
+  "operationMode": "router",
+  "internet": {
+    "connected": true,
+    "type": "dynamic",
+    "ip": "177.23.48.91",
+    "mask": "255.255.255.0",
+    "gateway": "177.23.48.1",
+    "dns1": "1.1.1.1",
+    "dns2": "8.8.8.8",
+    "mtu": 1500,
+    "hostname": "",
+    "unicast": false,
+    "useManualDns": false,
+    "macMode": "default",
+    "customMac": "B0:4E:26:A1:5C:81",
+    "nat": true,
+    "dnsPrivacy": "none",
+    "dnsMode": "default",
+    "secureProvider": "cloudflare",
+    "secureDns": "1.1.1.1",
+    "portSpeed": "auto",
+    "username": "",
+    "password": "",
+    "serviceName": "",
+    "serverName": "",
+    "connectionMode": "always",
+    "maxIdle": 15,
+    "echoInterval": 30,
+    "secondary": "dynamic",
+    "staticIp": "",
+    "staticMask": "",
+    "staticGw": "",
+    "staticDns": "",
+    "server": "",
+    "vlan": false,
+    "vlanId": "",
+    "vlanPrio": 0,
+    "onlineSince": "2026-12-11T13:03:02.037Z"
+  },
+  "ipv6": {
+    "enabled": false,
+    "type": "dynamic",
+    "ip": "",
+    "prefixLen": 64,
+    "gateway": "",
+    "dns1": "",
+    "dns2": "",
+    "prefix": "2001:db8:550::",
+    "lanType": "slaac-dhcp",
+    "useIpv4Account": true,
+    "username": "",
+    "password": "",
+    "macMode": "default",
+    "customMac": "",
+    "dnsPrivacy": "none",
+    "rules": []
+  },
+  "lan": {
+    "ip": "192.168.0.1",
+    "mask": "255.255.255.0",
+    "flow": true
+  },
+  "dhcp": {
+    "enabled": true,
+    "start": "192.168.0.100",
+    "end": "192.168.0.249",
+    "lease": 120,
+    "gateway": "192.168.0.1",
+    "dns1": "192.168.0.1",
+    "dns2": "",
+    "reservations": [
+      {
+        "id": "r1",
+        "mac": "70:B1:3D:88:01:03",
+        "ip": "192.168.0.103",
+        "desc": "Smart TV",
+        "enabled": true
+      }
+    ]
+  },
+  "iptv": {
+    "igmpProxy": true,
+    "igmpSnoop": true,
+    "igmpVer": "v2",
+    "enable": false,
+    "mode": "bridge",
+    "internetVlan": "",
+    "iptvVlan": "",
+    "ipPhoneVlan": "",
+    "priority": 0,
+    "iptvPort": "LAN4",
+    "internetPorts": [
+      "LAN1",
+      "LAN2",
+      "LAN3"
+    ]
+  },
+  "ddns": {
+    "provider": "tplink",
+    "enabled": false,
+    "username": "",
+    "password": "",
+    "domains": []
+  },
+  "routes": [],
+  "wireless": {
+    "smartConnect": false,
+    "smartSsid": "TP-Link_BE550",
+    "smartPassword": "tplink550",
+    "smartSecurity": "wpa2wpa3",
+    "smartHide": false,
+    "twt": false,
+    "ofdma": "off",
+    "mlo": {
+      "enabled": true,
+      "ssid": "TP-Link_BE550_MLO",
+      "password": "tplink550",
+      "security": "wpa3",
+      "hide": false,
+      "bands": [
+        "2.4",
+        "5",
+        "6"
+      ]
+    },
+    "bands": {
+      "5": {
+        "enabled": true,
+        "ssid": "TP-Link_BE550_5",
+        "hide": false,
+        "security": "wpa2wpa3",
+        "password": "tplink550",
+        "power": "high",
+        "width": "auto",
+        "channel": "auto",
+        "mode": "802.11a/n/ac/ax/be",
+        "psc": false,
+        "widths": [
+          "auto",
+          "20",
+          "40",
+          "80",
+          "160"
+        ]
+      },
+      "6": {
+        "enabled": true,
+        "ssid": "TP-Link_BE550_6",
+        "hide": false,
+        "security": "wpa3",
+        "password": "tplink550",
+        "power": "high",
+        "width": "auto",
+        "channel": "auto",
+        "mode": "802.11ax/be",
+        "psc": true,
+        "widths": [
+          "auto",
+          "20",
+          "40",
+          "80",
+          "160",
+          "320"
+        ]
+      },
+      "2.4": {
+        "enabled": true,
+        "ssid": "TP-Link_BE550_2.4",
+        "hide": false,
+        "security": "wpa2wpa3",
+        "password": "tplink550",
+        "power": "high",
+        "width": "auto",
+        "channel": "auto",
+        "mode": "802.11b/g/n/ax/be",
+        "psc": false,
+        "widths": [
+          "auto",
+          "20",
+          "40"
+        ]
+      }
+    }
+  },
+  "multiNetworks": [],
+  "schedules": [],
+  "wps": {
+    "enabled": true,
+    "routerPin": true,
+    "pin": "48291736"
+  },
+  "radio": {
+    "wmm": true,
+    "apIsolation": false,
+    "airtime": true,
+    "beamforming": true,
+    "shortGi": true,
+    "beacon": 100,
+    "rts": 2346,
+    "dtim": 1,
+    "groupKey": 0
+  },
+  "guest": {
+    "seeEachOther": true,
+    "accessLan": false,
+    "bands": {
+      "5": {
+        "enabled": false,
+        "ssid": "TP-Link_Guest_5G",
+        "hide": false,
+        "security": "wpa2wpa3",
+        "password": "visita550",
+        "bandwidth": false,
+        "down": 20,
+        "up": 10,
+        "time": "always"
+      },
+      "6": {
+        "enabled": false,
+        "ssid": "TP-Link_Guest_6G",
+        "hide": false,
+        "security": "wpa2wpa3",
+        "password": "visita550",
+        "bandwidth": false,
+        "down": 20,
+        "up": 10,
+        "time": "always"
+      },
+      "2.4": {
+        "enabled": true,
+        "ssid": "TP-Link_Guest",
+        "hide": false,
+        "security": "wpa2wpa3",
+        "password": "visita550",
+        "bandwidth": false,
+        "down": 20,
+        "up": 10,
+        "time": "always"
+      }
+    }
+  },
+  "iot": {
+    "bands": {
+      "5": {
+        "enabled": false,
+        "ssid": "TP-Link_IoT_5G",
+        "hide": false,
+        "security": "wpa2",
+        "password": "iot550home"
+      },
+      "2.4": {
+        "enabled": true,
+        "ssid": "TP-Link_IoT",
+        "hide": false,
+        "security": "wpa2",
+        "password": "iot550home"
+      }
+    }
+  },
+  "usb": {
+    "inserted": true,
+    "name": "USB_DISK",
+    "fs": "NTFS",
+    "capacity": 256,
+    "used": 48.6,
+    "folders": [
+      {
+        "name": "Fotos",
+        "share": true
+      },
+      {
+        "name": "Videos",
+        "share": true
+      },
+      {
+        "name": "Backup",
+        "share": true
+      },
+      {
+        "name": "TimeMachine",
+        "share": false
+      }
+    ],
+    "sambaWin": true,
+    "sambaMac": true,
+    "ftp": true,
+    "ftpInternet": false,
+    "ftpPort": 21,
+    "serverName": "TP-SHARE",
+    "media": true,
+    "secure": false,
+    "accounts": [
+      {
+        "id": "u1",
+        "user": "admin",
+        "password": "admin",
+        "access": "rw"
+      },
+      {
+        "id": "u2",
+        "user": "visit",
+        "password": "visit",
+        "access": "ro"
+      }
+    ],
+    "timeMachine": {
+      "enabled": false,
+      "volume": "TimeMachine",
+      "limit": 0
+    }
+  },
+  "easymesh": {
+    "enabled": true,
+    "k": true,
+    "v": true,
+    "r": true
+  },
+  "meshDevices": [
+    {
+      "id": "m1",
+      "name": "Archer BE550",
+      "location": "Sala",
+      "role": "controller",
+      "mac": "B0:4E:26:A1:5C:80",
+      "ip": "192.168.0.1",
+      "model": "Archer BE550",
+      "clients": 5,
+      "online": true,
+      "signal": 100
+    },
+    {
+      "id": "m2",
+      "name": "RE700X",
+      "location": "Quarto",
+      "role": "agent",
+      "mac": "B0:4E:26:C2:11:4F",
+      "ip": "192.168.0.2",
+      "model": "RE700X",
+      "clients": 1,
+      "online": true,
+      "signal": 72
+    }
+  ],
+  "homeshield": {
+    "profiles": [
+      {
+        "id": "hs1",
+        "name": "Criança",
+        "age": "child",
+        "devices": [
+          "c2"
+        ],
+        "categories": [
+          "adult",
+          "gambling",
+          "malware"
+        ],
+        "block": [
+          "tiktok.com"
+        ],
+        "allow": [
+          "wikipedia.org"
+        ],
+        "bedtime": true,
+        "bedStart": "21:00",
+        "bedEnd": "07:00",
+        "weekendBed": false,
+        "paused": false,
+        "limitEnabled": true,
+        "weekdayHours": 2,
+        "weekendHours": 3
+      }
+    ]
+  },
+  "qos": {
+    "enabled": false,
+    "down": 600,
+    "up": 300,
+    "priorities": []
+  },
+  "security": {
+    "spi": true,
+    "dos": true,
+    "icmp": true,
+    "icmpRate": 50,
+    "udp": true,
+    "udpRate": 500,
+    "syn": true,
+    "synRate": 50,
+    "wanPing": false,
+    "pptpPass": true,
+    "l2tpPass": true,
+    "ipsecPass": true,
+    "dosHosts": [],
+    "accessEnabled": false,
+    "accessMode": "deny",
+    "guestException": true,
+    "accessList": [],
+    "bindingEnabled": false,
+    "bindings": [],
+    "alg": {
+      "ftp": true,
+      "tftp": true,
+      "h323": true,
+      "sip": true,
+      "rtsp": true,
+      "pptp": true,
+      "l2tp": true,
+      "ipsec": true
+    },
+    "isolationEnabled": false,
+    "isolated": []
+  },
+  "nat": {
+    "forwarding": [
+      {
+        "id": "pf1",
+        "name": "Servidor Web",
+        "extPort": "80",
+        "intPort": "80",
+        "proto": "TCP",
+        "ip": "192.168.0.106",
+        "enabled": true
+      }
+    ],
+    "triggering": [],
+    "dmz": false,
+    "dmzIp": "",
+    "upnp": true,
+    "upnpRules": [
+      {
+        "proto": "UDP",
+        "ext": "3074",
+        "int": "3074",
+        "ip": "192.168.0.103",
+        "app": "Xbox"
+      },
+      {
+        "proto": "TCP",
+        "ext": "443",
+        "int": "443",
+        "ip": "192.168.0.106",
+        "app": "HTTPS"
+      }
+    ]
+  },
+  "vpn": {
+    "openvpn": {
+      "enabled": false,
+      "proto": "UDP",
+      "iface": "TUN",
+      "port": 1194,
+      "subnet": "10.8.0.0",
+      "netmask": "255.255.255.0",
+      "access": "home",
+      "cert": false,
+      "certAt": ""
+    },
+    "pptp": {
+      "enabled": false,
+      "start": "10.20.0.10",
+      "end": "10.20.0.19",
+      "samba": true,
+      "netbios": true,
+      "unencrypted": false,
+      "accounts": []
+    },
+    "l2tp": {
+      "enabled": false,
+      "start": "10.30.0.10",
+      "end": "10.30.0.19",
+      "psk": "",
+      "netbios": false,
+      "accounts": []
+    },
+    "wireguard": {
+      "enabled": false,
+      "tunnel": "10.9.0.1",
+      "prefix": 24,
+      "port": 51820,
+      "access": "home",
+      "dns": true,
+      "keepalive": 25,
+      "privateKey": "",
+      "publicKey": "",
+      "accounts": []
+    },
+    "merge": {
+      "enabled": false,
+      "mode": "all",
+      "allServer": "",
+      "servers": [],
+      "clients": []
+    }
+  },
+  "system": {
+    "timeMode": "internet",
+    "hours24": true,
+    "timezone": "America/Sao_Paulo",
+    "ntp1": "0.pool.ntp.org",
+    "ntp2": "1.pool.ntp.org",
+    "manualDate": "",
+    "manualTime": "",
+    "dst": false,
+    "dstStart": "10-01 00:00",
+    "dstEnd": "02-01 00:00",
+    "firmwareAuto": false,
+    "firmwareTime": "03:00",
+    "rebootEnabled": false,
+    "rebootTime": "03:30",
+    "rebootDays": [
+      0
+    ],
+    "ledNight": false,
+    "ledOff": "00:00",
+    "ledOn": "07:00",
+    "eco": false,
+    "ecoSmart": true,
+    "ecoMode": "balance",
+    "ecoWhen": "always",
+    "ecoSlots": [],
+    "logs": [
+      {
+        "id": "1620ea7f",
+        "time": "2026-12-11T13:12:11.573Z",
+        "type": "System",
+        "level": "INFO",
+        "content": "Configuração atualizada: operationMode."
+      },
+      {
+        "id": "15e70254",
+        "time": "2026-12-11T13:12:03.388Z",
+        "type": "System",
+        "level": "INFO",
+        "content": "Configuração atualizada: operationMode."
+      },
+      {
+        "id": "4a660a6d",
+        "time": "2026-12-11T13:10:14.760Z",
+        "type": "System",
+        "level": "INFO",
+        "content": "Login na página de gerenciamento."
+      },
+      {
+        "id": "18b05ac2",
+        "time": "2026-12-11T13:04:05.581Z",
+        "type": "System",
+        "level": "INFO",
+        "content": "Configuração atualizada: Wireless."
+      },
+      {
+        "id": "f93b3247",
+        "time": "2026-12-11T13:03:25.415Z",
+        "type": "System",
+        "level": "INFO",
+        "content": "Login na página de gerenciamento."
+      },
+      {
+        "id": "757d121f",
+        "time": "2026-12-11T13:03:11.582Z",
+        "type": "System",
+        "level": "INFO",
+        "content": "Configuração atualizada: Internet."
+      },
+      {
+        "id": "14da9d4e",
+        "time": "2026-12-11T13:03:11.575Z",
+        "type": "System",
+        "level": "INFO",
+        "content": "Configuração atualizada: Internet."
+      },
+      {
+        "id": "8cce6610",
+        "time": "2026-12-11T13:03:11.567Z",
+        "type": "System",
+        "level": "INFO",
+        "content": "Login na página de gerenciamento."
+      },
+      {
+        "id": "l1",
+        "time": "2026-12-11T13:03:02.037Z",
+        "type": "System",
+        "level": "INFO",
+        "content": "Sistema iniciado. Firmware 1.1.2."
+      },
+      {
+        "id": "l2",
+        "time": "2026-12-11T13:03:02.037Z",
+        "type": "DHCP",
+        "level": "INFO",
+        "content": "Servidor DHCP ativo. Pool 192.168.0.100-192.168.0.249."
+      },
+      {
+        "id": "l3",
+        "time": "2026-12-11T13:03:02.037Z",
+        "type": "Wireless",
+        "level": "INFO",
+        "content": "Redes 2.4 GHz, 5 GHz e 6 GHz no ar. MLO ativado."
+      },
+      {
+        "id": "l4",
+        "time": "2026-12-11T13:03:02.037Z",
+        "type": "NAT",
+        "level": "INFO",
+        "content": "UPnP ativo. Encaminhamento de porta HTTP habilitado."
+      }
+    ],
+    "logMail": {
+      "from": "",
+      "to": "",
+      "user": "",
+      "password": "",
+      "server": "",
+      "auto": false,
+      "frequency": "daily",
+      "auth": true
+    }
+  },
+  "clients": [
+    {
+      "id": "c1",
+      "name": "Notebook-Fred",
+      "ip": "192.168.0.101",
+      "mac": "3C:22:FB:11:20:01",
+      "conn": "5",
+      "rssi": -46,
+      "online": true,
+      "blocked": false,
+      "guest": false,
+      "iot": false,
+      "down": 3197,
+      "up": 951,
+      "limit": false,
+      "limitDown": 0,
+      "limitUp": 0,
+      "vendor": "Intel"
+    },
+    {
+      "id": "c2",
+      "name": "iPhone-Ana",
+      "ip": "192.168.0.102",
+      "mac": "A4:83:E7:55:10:22",
+      "conn": "6",
+      "rssi": -54,
+      "online": true,
+      "blocked": false,
+      "guest": false,
+      "iot": false,
+      "down": 3855,
+      "up": 756,
+      "limit": false,
+      "limitDown": 0,
+      "limitUp": 0,
+      "vendor": "Apple"
+    },
+    {
+      "id": "c3",
+      "name": "Smart-TV",
+      "ip": "192.168.0.103",
+      "mac": "70:B1:3D:88:01:03",
+      "conn": "wired",
+      "rssi": null,
+      "online": true,
+      "blocked": false,
+      "guest": false,
+      "iot": false,
+      "down": 3385,
+      "up": 704,
+      "limit": false,
+      "limitDown": 0,
+      "limitUp": 0,
+      "vendor": "Samsung"
+    },
+    {
+      "id": "c4",
+      "name": "Echo-Sala",
+      "ip": "192.168.0.104",
+      "mac": "68:37:E9:22:90:14",
+      "conn": "2.4",
+      "rssi": -61,
+      "online": true,
+      "blocked": false,
+      "guest": false,
+      "iot": true,
+      "down": 3338,
+      "up": 808,
+      "limit": false,
+      "limitDown": 0,
+      "limitUp": 0,
+      "vendor": "Amazon"
+    },
+    {
+      "id": "c5",
+      "name": "Moto-G84",
+      "ip": "192.168.0.105",
+      "mac": "B4:CE:F6:01:77:55",
+      "conn": "2.4",
+      "rssi": -58,
+      "online": true,
+      "blocked": false,
+      "guest": true,
+      "iot": false,
+      "down": 3902,
+      "up": 756,
+      "limit": false,
+      "limitDown": 0,
+      "limitUp": 0,
+      "vendor": "Motorola"
+    },
+    {
+      "id": "c6",
+      "name": "PC-Escritório",
+      "ip": "192.168.0.106",
+      "mac": "D8:BB:C1:19:AB:06",
+      "conn": "wired",
+      "rssi": null,
+      "online": false,
+      "blocked": false,
+      "guest": false,
+      "iot": false,
+      "down": 0,
+      "up": 0,
+      "limit": false,
+      "limitDown": 0,
+      "limitUp": 0,
+      "vendor": "Dell"
+    }
+  ],
+  "ports": [
+    {
+      "name": "WAN 2.5G",
+      "up": true,
+      "speed": "2.5 Gbps"
+    },
+    {
+      "name": "LAN1",
+      "up": true,
+      "speed": "1 Gbps"
+    },
+    {
+      "name": "LAN2",
+      "up": false,
+      "speed": "—"
+    },
+    {
+      "name": "LAN3",
+      "up": true,
+      "speed": "1 Gbps"
+    },
+    {
+      "name": "LAN4",
+      "up": false,
+      "speed": "—"
+    },
+    {
+      "name": "USB 3.0",
+      "up": true,
+      "speed": "USB"
+    }
+  ]
+}

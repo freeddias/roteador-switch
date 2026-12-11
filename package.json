@@ -1,0 +1,15 @@
+{
+  "name": "tplink-archer-be550",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simuladores locais das interfaces web de um roteador TP-Link Archer Wi-Fi 7 e de um switch Cisco Business 350.",
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
